@@ -1,0 +1,581 @@
+/* Google Fonts Import */
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    line-height: 1.7em;
+    font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Montserrat", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+a:hover, a:focus {
+    text-decoration: none;
+    color: inherit;
+}
+.row {
+    width: 100%;
+    float: left;
+}
+.col-4{
+    width: 33.33%;
+    float: left;
+    padding: 15px; 
+    box-sizing: border-box;
+}
+.col-6 {
+    width: 50%;
+    float: left;
+}
+.col-12 {
+    width: 100%;
+    float: left;
+}
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+.header::after,
+.row::after,
+.container::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+
+/* Header CSS Start Here */
+
+
+
+
+.header {
+    width: 100%;
+    float: left;
+    height: 90px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    float: left;
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    line-height: 90px;
+}
+.logo img {
+    height: 70px;
+    vertical-align: middle;
+}
+
+.header .main-menu {
+    float: right;
+}
+.header .main-menu li {
+    float: left;
+    list-style: none;
+}
+
+.header .main-menu li a {
+    display: block;
+    font-size: 15px;
+    padding: 0 15px;
+    line-height: 90px;
+    color: #333;
+    font-weight: 500;
+    transition: all 0.5s ease;
+}
+
+.header .main-menu li a:hover {
+    color: #0665C4;
+}
+.header .main-menu li.active a {
+    color: #0665C4;
+}
+/* Header Css ends here */
+/* Banner Section start here */
+.banner{
+    width: 100%;
+    height: 700px;
+    float: left;
+    background: url('../images/banner.jpg') no-repeat center center/cover;
+    padding: 100px 0;
+    margin-bottom: 50px;
+    
+}
+
+
+.banner-content{
+    float: left;
+    margin: 75px 0px 0px 0px;
+}
+
+.banner-content h1{
+    font-size: 45px;
+    color: aliceblue;
+    line-height: 1.3em;
+    margin: 0;
+}
+.banner-content p {
+    font-size: 25px;
+    color: aliceblue;
+    line-height: 1.3em;
+    margin: 20px 0px 15px 0px;
+}
+
+.btn-primary{
+    background-color: rgb(0, 68, 255);
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.5s ease;
+}
+
+.btn-primary:hover{
+    background: white;
+    color: blue;
+    font-weight: 500;
+    transition: 0.5s ease;
+}
+
+/* Banner section ends here */
+
+/* Profile Card */
+
+.online-course{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 600;
+    margin: 50px;
+    
+}
+.profile-card {
+    width: 100%;
+    float: left;
+    position: relative;
+    margin-bottom: 70px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.profile-card img{
+    width: 100%;
+    height: 200px;
+    margin-bottom: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hot {
+    background-color: red;
+    color: white;
+    font-weight: 600;
+    position: absolute;
+    top: 20px;
+    right: 15px;
+    padding: 0px 18px 8px 25px;
+    clip-path: polygon(25% 0%, 100% 0%, 100% 64%, 19% 64%, 0 29%);
+}
+
+.price{
+    background-color: rgb(0, 89, 255);
+    color: white;
+    font-weight: 600;
+    position: absolute;
+    right: 20px;
+    top: 140px;
+    padding: 10px;
+}
+
+
+.online-course2 {
+    width: 90%;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+    font-weight: 500;
+    margin: 0px 0px 0px 15px;
+}
+
+.profile-card h2 {
+    font-size: 18px;
+    color: #333;
+    margin: 10px 0 20px 15px;
+    text-align: left;
+    font-weight: 700;
+}
+.duration {
+    width: 85%;
+    float: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    margin: 0px 15px 0px 15px;
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.duration h3 {
+    font-size: 14px;
+    color: #666;
+    font-weight: 400;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+
+
+.hardness {
+    width: 85%;
+    float: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    margin: 0px 10px 0px 15px;
+    
+}
+
+.hardness h3 {
+    font-size: 14px;
+    color: #666;
+    font-weight: 400;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.hardness h3 i {
+    margin-left: 5px;
+    color: #0665C4;
+}
+
+/* Banner Section ends here */
+
+/* feature section start here */
+.features {
+    width: 100%;
+    float: left;
+    background: #f5f7fb;
+    margin-bottom: 50px;
+}
+
+.feature-row {
+    width: 100%;
+    float: left;
+    display: flex;
+    align-items: center;
+}
+
+.feature-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.feature-image {
+    width: 50%;
+}
+
+.feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.feature-content {
+    width: 50%;
+    padding: 60px;
+}
+
+.feature-content h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #0a2540;
+}
+
+.feature-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+
+/* feature section ends here */
+/* testimoniel section start here */
+/* testimonial section start here */
+.testimonial {
+    width: 100%;
+    float: left;
+    background: #d8e8f5;
+    padding: 90px;
+    text-align: center;
+}
+
+.testimonial-content {
+    width: 800px;
+    margin: 0 auto;
+    float: none;
+}
+
+.testimonial-icon {
+    width: 100%;
+    float: left;
+    margin-bottom: 20px;
+}
+
+.testimonial-icon i {
+    font-size: 50px;
+    color: #0665C4;
+    background: #fff;
+    width: 90px;
+    height: 90px;
+    line-height: 90px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.testimonial h2 {
+    width: 100%;
+    float: left;
+    font-size: 32px;
+    font-weight: 700;
+    color: #0a2540;
+    margin-bottom: 15px;
+}
+
+.rating {
+    width: 100%;
+    float: left;
+    margin-bottom: 25px;
+}
+
+.rating i {
+    color: #ffc107;
+    font-size: 20px;
+    margin: 0 3px;
+}
+
+.testimonial-text {
+    width: 100%;
+    float: left;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.testimonial-avatars {
+    width: 100%;
+    float: left;
+    text-align: center;
+}
+
+.testimonial-avatars img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    margin: 0 10px;
+    float: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.testimonial-avatars img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* testimonial section ends here */
+/* testimoniel section ends here */
+/* why choose us section start here */
+.why-choose {
+    width: 100%;
+    float: left;
+    padding: 80px 0;
+    background: #fff;
+}
+
+.why-choose-content {
+    width: 100%;
+    float: left;
+    padding-right: 40px;
+}
+
+.why-choose-content h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #2d3e50;
+    margin-bottom: 20px;
+}
+
+.intro-text {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    width: 100%;
+    float: left;
+    background: #f5f7fb;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    float: left;
+    background: #0665C4;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 60px;
+    margin-right: 20px;
+}
+
+.stat-icon i {
+    font-size: 24px;
+    color: #fff;
+}
+
+.stat-content {
+    float: left;
+    width: calc(100% - 80px);
+}
+
+.stat-content h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2d3e50;
+    margin-bottom: 8px;
+}
+
+.stat-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666;
+    margin: 0;
+}
+
+.why-choose-image {
+    width: 100%;
+    height: 700px;
+    float: left;
+}
+
+.why-choose-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Clear floats in stat cards */
+.stat-card::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* why choose us section ends here */
+/* footer start here */
+/* footer section start here */
+.footer {
+    width: 100%;
+    float: left;
+    background: #0665C4;
+    padding: 25px 0;
+}
+
+.footer-content {
+    width: 100%;
+    float: left;
+}
+
+.copyright-text {
+    width: 50%;
+    float: left;
+}
+
+.copyright-text p {
+    font-size: 14px;
+    color: #fff;
+    margin: 0;
+    line-height: 40px;
+}
+
+.footer-social {
+    width: 50%;
+    float: right;
+    text-align: right;
+}
+
+.footer-social a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    text-align: center;
+    line-height: 40px;
+    margin-left: 10px;
+    transition: all 0.3s ease;
+}
+
+.footer-social a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-31px);
+}
+
+.footer-social a i {
+    font-size: 18px;
+    color: #fff;
+}
+
+/* Clear floats */
+.footer-content::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* footer section ends here */
+/* footer ends here */
